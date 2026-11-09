@@ -14,7 +14,7 @@ This wiki is for developers, human and AI. The user-facing overview is the [READ
 | Page | What it covers |
 | --- | --- |
 | [Vision & Scope](Vision-and-Scope) | Problem, target users, goals, non-goals, prior art |
-| [Architecture](Architecture) | Crates, settings registry, state files, generators, parser, conflicts, backends, CLI, security, testing, packaging |
+| [Architecture](Architecture) | Crates, settings registry, state files, generators, command builders, parser, conflicts, backends, CLI, security, testing, packaging |
 | [UX Concept](UX-Concept) | Window layout, navigation, search, apply model, indicators, first run, theming |
 | [Roadmap](Roadmap) | v0.1 scope and what comes after |
 | [Feature Catalog](Feature-Catalog) | The complete feature scope, per page, unordered |
