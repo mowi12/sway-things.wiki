@@ -15,10 +15,13 @@ This wiki is for developers, human and AI. The user-facing overview is the [READ
 | --- | --- |
 | [Vision & Scope](Vision-and-Scope) | Problem, target users, goals, non-goals, prior art |
 | [Architecture](Architecture) | Crates, settings registry, state files, generators, command builders, parser, conflicts, backends, CLI, security, testing, packaging |
+| [Sway Reference](Sway-Reference) | Verified facts about sway, SwayFX, the companion tools and the distributions, with sources |
 | [UX Concept](UX-Concept) | Window layout, navigation, search, apply model, indicators, first run, theming |
 | [Roadmap](Roadmap) | v0.1 scope and what comes after |
+| [Releasing](Releasing) | The release steps, the dry run and snapshots between releases |
 | [Feature Catalog](Feature-Catalog) | The complete feature scope, per page, unordered |
 
 ## Status
 
-Planning phase, no code yet. The first milestone is v0.1, described in the [Roadmap](Roadmap).
+Working toward v0.1: the core, the CLI and the app with the pages of the v0.1 scope exist, and packages are built on the
+openSUSE Build Service. What v0.1 contains and what comes after is in the [Roadmap](Roadmap).
