@@ -180,8 +180,8 @@ and a reload of sway waits for it. Without a session nothing can lock the user o
 | --- | --- | --- |
 | live | gaps, colors, input options | IPC command + persist |
 | reload | settings sway only honors at load | persist + `reload` after the user confirmed (reload banner) |
-| tool reload | the notification daemon's settings ([Notifications](Backends#notifications)) and the bar's ([Bar](Backends#bar)) (kanshi reloads through the [display profiles](Outputs)) | mako's `Reload`, swaync's `ReloadConfig` and `ReloadCss` over D-Bus; `SIGUSR2` to the waybar that runs our config |
-| re-login | `xwayland` (sway reads it only at startup), environment variables ([Environment](Backends#environment)) | persist + "takes effect after re-login" badge |
+| tool reload | the notification daemon's settings ([Notifications](Backends-Session-Tools#notifications)) and the bar's ([Bar](Backends-Bar#bar)) (kanshi reloads through the [display profiles](Outputs)) | mako's `Reload`, swaync's `ReloadConfig` and `ReloadCss` over D-Bus; `SIGUSR2` to the waybar that runs our config |
+| re-login | `xwayland` (sway reads it only at startup), environment variables ([Environment](Backends-Desktop-Integration#environment)) | persist + "takes effect after re-login" badge |
 | risky | see above | live + safety net, persist on _Keep_ |
 
 ## Sway command builders
