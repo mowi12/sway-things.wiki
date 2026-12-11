@@ -40,6 +40,7 @@ This wiki is for developers, human and AI. The user-facing overview is the [READ
 | ↳ [Services](Sway-Reference-Services) | BlueZ, NetworkManager, CUPS, SANE, power, logind, timedated, localed |
 | ↳ [Desktop integration](Sway-Reference-Desktop-Integration) | Apps and autostart, environment, portals |
 | [UX Concept](UX-Concept) | Window layout, rows, navigation, search, apply model, indicators, first run, theming |
+| ↳ [Writing](UX-Writing) | Voice, sentences, length, punctuation, capitalization and terms of the app's texts |
 | ↳ [Devices](UX-Devices) | Input devices, Sound |
 | ↳ [Connections](UX-Connections) | Bluetooth, Network, Printers & Scanners |
 | ↳ [Screens](UX-Screens) | Displays, Workspaces, Brightness & Night Light |

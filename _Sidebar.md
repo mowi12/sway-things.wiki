@@ -26,6 +26,7 @@
   - [Services](Sway-Reference-Services)
   - [Desktop integration](Sway-Reference-Desktop-Integration)
 - [UX Concept](UX-Concept)
+  - [Writing](UX-Writing)
   - [Devices](UX-Devices)
   - [Connections](UX-Connections)
   - [Screens](UX-Screens)
