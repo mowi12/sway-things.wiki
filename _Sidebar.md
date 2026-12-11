@@ -15,6 +15,7 @@
   - [Command Line](Command-Line)
   - [UI Architecture](UI-Architecture)
     - [Custom Pages](UI-Custom-Pages)
+    - [UI Components](UI-Components)
   - [Testing](Testing)
     - [Integration Tests](Integration-Tests)
     - [GUI Tests](GUI-Tests)

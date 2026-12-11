@@ -29,6 +29,7 @@ This wiki is for developers, human and AI. The user-facing overview is the [READ
 | ↳ [Command Line](Command-Line) | Commands, doctor, hooks |
 | ↳ [UI Architecture](UI-Architecture) | The GTK app and translations |
 | ↳↳ [Custom Pages](UI-Custom-Pages) | The pages with more than rows: their widgets and what they read |
+| ↳↳ [UI Components](UI-Components) | The foundations, shared components and construction kits of the GUI |
 | ↳ [Testing](Testing) | Which tests exist and where they run; unit, golden files, architecture, fuzzing, install |
 | ↳↳ [Integration Tests](Integration-Tests) | Against a real sway and SwayFX and the stand-ins, in containers |
 | ↳↳ [GUI Tests](GUI-Tests) | The window on a display: contrast, keyboard, rows, stalls |
