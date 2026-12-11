@@ -27,6 +27,8 @@
   - [Desktop integration](Sway-Reference-Desktop-Integration)
 - [UX Concept](UX-Concept)
   - [Devices](UX-Devices)
+  - [Connections](UX-Connections)
+  - [Screens](UX-Screens)
   - [Appearance](UX-Appearance)
   - [Desktop](UX-Desktop)
   - [System](UX-System)

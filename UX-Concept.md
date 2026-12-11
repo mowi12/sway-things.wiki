@@ -109,10 +109,12 @@ page of its group.
 
 | Group | Pages |
 | --- | --- |
-| [**Devices**](UX-Devices) | Mouse & Touchpad · Keyboard · Cursor & Tablet · Displays · Sound · Bluetooth · Network · Printers & Scanners |
-| [**Appearance**](UX-Appearance) | Windows · Wallpaper · Apps Look & Feel · Bar |
-| [**Desktop**](UX-Desktop) | Window Behavior · Workspaces · Keyboard Shortcuts · Notifications · Apps & Autostart · Screenshots & Clipboard |
-| [**System**](UX-System) | Power & Lock · Brightness & Night Light · Region & Time · Accessibility · Environment · About & Maintenance |
+| [**Devices**](UX-Devices) | Mouse & Touchpad · Keyboard · Cursor & Tablet · Sound |
+| [**Connections**](UX-Connections) | Network · Bluetooth · Printers & Scanners |
+| [**Screens**](UX-Screens) | Displays · Workspaces · Wallpaper · Brightness & Night Light |
+| [**Appearance**](UX-Appearance) | Windows · Apps Look & Feel · Bar |
+| [**Desktop**](UX-Desktop) | Window Behavior · Keyboard Shortcuts · Notifications · Apps & Autostart · Screenshots & Clipboard |
+| [**System**](UX-System) | Power & Battery · Lock Screen · Region & Time · Accessibility · Environment · About & Maintenance |
 
 A thin line, inset to the rows' text, separates the groups: above every group heading but the first, none between the
 pages of a group and none in the search results. Like the headings, the lines take no focus, so the arrow keys skip
@@ -283,7 +285,7 @@ line is little to ask for it. On first run (or whenever the line is missing) it 
 
 ## Handover flows for companion tools
 
-Built for the Bar page, planned with the Notifications and Power & Lock pages. When a tool is configured by a
+Built for the Bar page, planned with the Notifications and Lock Screen pages. When a tool is configured by a
 hand-written file that we may not write (e.g. `~/.config/waybar/config.jsonc`):
 
 ```text
